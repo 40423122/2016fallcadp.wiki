@@ -36,3 +36,59 @@ Requirements
 4. 0-2 years mechanical engineering experience.
 5. Proficiency in CAD modeling, CATIA v5 experience highly valued but not required.
 6. MS or BS in Mechanical Engineering, or equivalent in experience and exceptional ability
+ 
+至於 Ingersoll Rand 公司在招聘 Computer Aided Designer, 則列出下列訊息:
+
+SUMMARY
+
+Responsible for creating computer aided design (CAD) drawings using standard CAD digitizing techniques and skills.  Also responsible for the system graphics required to support automation systems design.
+ 
+ESSENTIAL FUNCTIONS AND RESPONSIBILITIES include the following.  Other functions may be assigned.
+1. Applies computer aided design technology to engineering principles and practices.
+2. Incorporates knowledge of Trane product design and installation to CAD design process.
+3. Prepares accurately detailed layouts to produce engineering drawing including wiring and installation details.
+4. Reads blueprints and provides site drawings according to specifications.
+5. Creates new CAD files from marked up templates or sketches.
+6. Creates bill of material to be included on drawings from information provided by Project Engineers.
+7. Revise existing HVAC mechanical or control CAD files from red-lined to as-built status.
+8. Creates new static background files from existing CAD files or sketches.
+9. Archives CAD files for warranty transition.
+10. Types up and imports damper and valve schedules.
+11. Types up and imports sequences of operations.
+12. Interacts with appropriate staff to answer questions and resolve potential concerns. 
+13. Works with other team members including engineers and technicians to obtain concise information necessary to the design process and answer questions or provide information for the installation process.
+14. Keeps abreast of information regarding Trane products, installation and design.
+15. Completes drawings according to scheduled deadlines.
+16. Flexibility to work overtime/weekends, as needed.
+ 
+QUALIFICATIONS  To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.
+ 
+EDUCATION and/or EXPERIENCE
+
+An Associates Degree from college or technical school in Computer-Aided Design or Drafting; or at least six (6) months related experience and/or training; or equivalent combination of education and experience.  Working knowledge of AutoCAD or other computer aided design, Microsoft Office software required.  HVAC/technical work experience preferred.
+ 
+LANGUAGE SKILLS
+
+Ability to read and interpret documents such as specifications, plans, operating and maintenance instructions, and procedure manuals.  Ability to write routine reports and correspondence.  Ability to speak effectively before groups of customers or employees of organization.
+ 
+MATHEMATICAL SKILLS
+
+Ability to apply concepts such as fractions, percentages, ratios, and proportions to practical situations.
+ 
+REASONING ABILITY
+
+Ability to solve practical problems and deal with a variety of concrete variables in situations where only limited standardization exists. Ability to interpret a variety of instructions furnished in written, oral, diagram, or schedule form.
+ 
+PHYSICAL DEMANDS  
+
+The physical demands described here are representative of those that must be met by an employee to successfully perform the essential functions of this job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.
+ 
+While performing the duties of this job, the employee is frequently required to stand, walk, and sit; and to use hands to finger, handle, and feel.  The employee is occasionally required  to reach with hands and arms; and stoop, kneel, crouch, or crawl.  The employee must occasionally lift and/or move up to 25 pounds.  Specific vision abilities required by this job include close vision, depth perception, and ability to adjust focus.
+ 
+WORK ENVIRONMENT  
+
+The work environment characteristics described here are representative of those an employee encounters while performing the essential functions of this job. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.
+ 
+This position typically works in an office environment.  The noise level in the work environment is usually moderate.
+ 
+We are committed to helping you reach your professional, personal and financial goals. We offer competitive compensation that aligns with our business strategies and comprehensive benefits to help you live your healthiest. We are committed to building an inclusive and diverse culture that engages as well as values the different backgrounds and experiences of our employee, which, in turn, spurs innovation, generates creative solutions and enhances our customer relations. 
