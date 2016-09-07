@@ -44,6 +44,7 @@ SUMMARY
 Responsible for creating computer aided design (CAD) drawings using standard CAD digitizing techniques and skills.  Also responsible for the system graphics required to support automation systems design.
  
 ESSENTIAL FUNCTIONS AND RESPONSIBILITIES include the following.  Other functions may be assigned.
+
 1. Applies computer aided design technology to engineering principles and practices.
 2. Incorporates knowledge of Trane product design and installation to CAD design process.
 3. Prepares accurately detailed layouts to produce engineering drawing including wiring and installation details.
