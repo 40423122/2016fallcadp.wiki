@@ -1,5 +1,7 @@
 Welcome to the 2016fallcadp wiki!
 
+課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcadp.html
+
 從<a href="http://www.jobwiki.com.tw/vote.aspx?dutyB=160114-%E6%A9%9F%E6%A2%B0%E8%A8%AD%E8%A8%88%EF%BC%8F%E7%B9%AA%E5%9C%96%E4%BA%BA%E5%93%A1">機械設計工程師職務說明</a>中, 列出一位機械設計工程師的工作內容為:
 
 1. 參與機械設計討論及制定之會議
